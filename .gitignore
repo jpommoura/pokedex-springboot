@@ -1,0 +1,20 @@
+# Credenciais
+.env
+.env.local
+*.env
+!.env.example
+
+# Frontend
+node_modules/
+dist/
+
+# Backend
+backend/target/
+*.class
+*.log
+
+# IDEs / SO
+.idea/
+*.iml
+.vscode/
+.DS_Store
